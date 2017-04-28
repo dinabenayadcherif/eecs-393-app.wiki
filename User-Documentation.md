@@ -3,6 +3,8 @@ Our web application can be reached at: https://eecs393-spring2017.appspot.com/
 
 When you log in with your Case ID, and there is no OAuth token for your Case ID, it will automatically use Vimig’s OAuth token to log into the web application. 
 
+We also wanted to make sure that the website looked the same amongst all browsers and platforms.
+
 ## Courses
 When you log in, you will see that there are several courses listed on the left hand side of the web application. You can click all of them and see how the chat bar changes with every course. You can see that the first class is automatically selected when you load the page. All courses are pulled from the Canvas API.
 
