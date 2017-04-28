@@ -46,6 +46,7 @@ There have been a number of improvements to the application since the demo we ha
 # Known Errors
 
 * Error with chat "send" button display on Macs
+* (On dev_appserver only) If two documents are tried to be removed without refreshing, the url doesn't redirect properly
 
 # Moving Forward
 
